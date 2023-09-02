@@ -1,0 +1,3 @@
+DBのマニュアル管理
+Goals
+is_valid: API取得データに重複があった場合、false
